@@ -1,0 +1,10 @@
+# Altium: backups, logs, previews and outputs it writes by itself
+History/
+Project Logs for */
+Project Outputs for */
+__Previews/
+
+# operating systems
+Thumbs.db
+desktop.ini
+.DS_Store

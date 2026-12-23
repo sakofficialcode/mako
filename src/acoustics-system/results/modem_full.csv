@@ -1,0 +1,24 @@
+group,label,packets,found,header_ok,delivered_first,delivered_second,false_accepted,mean_snr_db,mean_subbands,duration_s
+quiet,"Pool noise and echoes only",60,100,100,100,100,0,49.0,10.0,1.37
+echo,"Very long echoes (200 ms)",60,100,93,93,93,0,53.9,10.0,1.37
+m16_0,"M16 nonstop, as strong as us [first message without mask: 100%, header 100%]",60,98,98,98,100,0,47.8,5.0,1.37
+m16_10,"M16 nonstop, 10 dB stronger [first message without mask: 100%, header 100%]",60,100,100,100,100,0,49.5,5.0,1.37
+m16_20,"M16 nonstop, 20 dB stronger [first message without mask: 60%, header 95%]",60,98,98,98,93,0,47.6,4.9,1.37
+m16_30,"M16 nonstop, 30 dB stronger",60,98,98,98,98,0,48.5,4.2,1.37
+burst_20,"M16 packets half the time, 20 dB stronger",60,100,100,100,100,0,48.5,4.8,1.37
+hop_0,"Hopping modem 50-65 kHz, as strong as us",60,100,100,100,100,0,48.2,4.0,1.37
+hop_10,"Hopping modem 50-65 kHz, 10 dB stronger",60,100,100,98,98,0,48.6,4.0,1.37
+hop_20,"Hopping modem 50-65 kHz, 20 dB stronger",60,100,97,90,90,0,49.4,4.0,1.37
+both_10,"Both, 10 dB stronger",60,100,100,100,100,0,49.1,4.0,1.37
+pinger,"RoboSub pinger (177 dB) during the packet",60,100,100,100,100,0,49.0,10.0,1.37
+motion,"Closing speed up to 1 m/s either way",60,100,100,100,100,0,49.2,10.0,1.37
+snr_3,"Very faint: 3 dB",60,0,0,0,0,0,3.0,10.0,1.37
+snr_6,"Very faint: 6 dB",60,10,10,10,10,0,6.0,10.0,1.37
+snr_9,"Very faint: 9 dB",60,38,38,38,38,0,9.0,10.0,1.37
+snr_12,"Faint: 12 dB",60,78,78,78,78,0,12.0,10.0,1.37
+snr_15,"Faint: 15 dB",60,90,90,90,90,0,15.0,10.0,1.37
+no_none,"Nobody of ours sends: pool noise",60,0,0,0,0,0,47.7,10.0,1.37
+no_burst,"Nobody of ours sends: M16 packets",60,17,0,0,0,0,49.1,4.8,1.37
+no_hop,"Nobody of ours sends: hopping modem",60,15,0,0,0,0,47.9,4.0,1.37
+no_ping,"Nobody of ours sends: pinger",60,0,0,0,0,0,48.6,10.0,1.37
+pingers,"Four pingers in turn, 8 pings per second, 177 dB",60,100,100,100,100,0,49.0,9.7,1.37

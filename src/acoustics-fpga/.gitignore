@@ -1,0 +1,3 @@
+# build outputs: scripts/build.sh writes them (bitstreams, reports with local paths, the firmware image)
+out/
+fw/fw.elf

@@ -1,0 +1,6 @@
+group,packets,float_header,fixed_header,float_delivered,fixed_delivered,float_false,fixed_false
+quiet,4,100,100,100,100,0,0
+echo,4,100,100,100,100,0,0
+m16_20,4,75,75,75,75,0,0
+hop_20,4,100,100,75,75,0,0
+snr_15,4,75,75,75,75,0,0
